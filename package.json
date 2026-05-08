@@ -1,0 +1,13 @@
+{
+  "name": "memory-game-ts",
+  "version": "1.0.0",
+ "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "live-server --port=5500 --host=0.0.0.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "typescript": "^5.4.0"
+  }
+}

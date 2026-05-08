@@ -1,0 +1,59 @@
+.modal-game {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.96);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.25),
+        0 0 0 6px #2a75bb,
+        0 0 0 12px #ffcb05;
+
+    border: none;
+    padding: 1.5rem;
+}
+
+/* HEADER */
+.modal-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.modal-header .btn-close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+/* TÍTULO */
+.modal-game h2 {
+    font-family: 'Silkscreen', cursive;
+    font-size: 1.8rem;
+    color: #0f3961;
+    text-shadow: 2px 2px 0 #ffcb05;
+    margin: 0;
+}
+
+/* MENSAGEM */
+.modal-game .message {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* RESULTADOS */
+.result {
+    background: #f5f5f5;
+    padding: 10px 20px;
+}
+
+.result p {
+    margin: 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.result span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0f3961;
+}

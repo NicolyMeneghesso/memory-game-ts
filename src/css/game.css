@@ -1,0 +1,95 @@
+.card-main {
+  width: 100%;
+  padding: 2rem;
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.53);
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.25),
+    0 0 0 6px #2a75bb,
+    0 0 0 12px #ffcb05;
+}
+
+/* GRID  */
+.game {
+  display: grid;
+  gap: 16px;
+
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 992px) {
+  .game {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .card-main {
+    width: 100%;
+  }
+
+  .game {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* CARD */
+.card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  perspective: 1000px;
+
+  cursor: pointer;
+
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+/* container que gira */
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* efeito de virar */
+.card.show .card-inner {
+  transform: rotateY(180deg);
+}
+
+/* IMAGENS */
+.card img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  padding: 10px;
+
+  border-radius: 16px;
+  border: 4px solid #2a75bb;
+  background: white;
+
+  backface-visibility: hidden;
+}
+
+.card-front {
+  transform: rotateY(180deg);
+}
+
+.card-back {
+  transform: rotateY(0deg);
+}
+
+.card.matched {
+  pointer-events: none;
+}
